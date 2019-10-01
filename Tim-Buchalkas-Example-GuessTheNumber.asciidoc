@@ -1,0 +1,8 @@
+== Setup Multi Module Project
+
+== Dependencies
+
+=== logback (from hello maven)
+
+
+
