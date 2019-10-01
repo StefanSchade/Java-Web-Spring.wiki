@@ -1,0 +1,12 @@
+:sectnums:
+:sectlinks:
+
+:tip-caption: :bulb:
+:note-caption: :information_source:
+:important-caption: :heavy_exclamation_mark:
+:caution-caption: :fire:
+:warning-caption: :warning:
+
+== Definition
+
+A Bean is a simple Java Object that is instantiated and managed by an https://github.com/StefanSchade/Java-Web-Spring/wiki/IoC-Container[IoC container]
