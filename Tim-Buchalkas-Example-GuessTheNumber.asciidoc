@@ -1,8 +1,16 @@
-== Setup Multi Module Project
+== Create Multi Module Project
 
-== Dependencies
+== Project Setup
 
-=== logback (from hello maven)
+* Copy logback.xml from previous example
+* Setup dependency management in central pom
+* Create properties for version number
+* 
 
+== Using Spring Container
 
+* Explain IOC (Here we are looking at xml config, annotation later)
+* Start Beans.xml config file
+* Present UML Diagram (impl suffix for Implementaito)
+* 
 
