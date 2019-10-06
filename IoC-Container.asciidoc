@@ -27,3 +27,13 @@ A componoent of the Spring Framework that contains the beans and manages their c
 
 This process is fundamentally the inverse (hence the name, Inversion of Control) of the bean itself controlling the instantiation or location of its dependencies by using direct construction of classes or a mechanism such as the Service Locator pattern
 
+
+== Dependency Injection
+
+=== XML-Based
+
+==== Constructor based
+
+==== Setter based
+
+
