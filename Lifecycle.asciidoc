@@ -9,6 +9,8 @@
 
 == Initializing via xml
 
+destroy likewise
+
 either in the beans tag, set attribute `default-init-method` to the method name
 
 or 
