@@ -13,3 +13,16 @@
 https://en.wikipedia.org/wiki/JSR_250
 
 
+== kochrezept
+
+
+
+1. define bean 
+
+2. annotations api in dependencies javax.annotation
+
+3. add dependency to module poms wo version
+
+
+
+
