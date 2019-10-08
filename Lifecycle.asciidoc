@@ -7,4 +7,14 @@
 :caution-caption: :fire:
 :warning-caption: :warning:
 
-== ...
+== Initializing via xml
+
+either in the beans tag, set attribute `default-init-method` to the method name
+
+or 
+
+for a single bean
+
+sett the attribute `init-method` to the method name
+
+Problem: Chaos in large projects better annotation
