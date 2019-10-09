@@ -18,6 +18,23 @@ context.getBean
 == java class
 
 
+
+=== bean definitions
+
+java config class
+
+
+
+    @bean
+    public MyClassInterface() {
+        return MyClassImplementation();
+    }
+
+
+Usefull in situations when we need additional configuration in beans
+
+
+
 == annotations
 
 Add a java class for the 
