@@ -1,0 +1,21 @@
+:sectnums:
+:sectlinks:
+
+:tip-caption: :bulb:
+:note-caption: :information_source:
+:important-caption: :heavy_exclamation_mark:
+:caution-caption: :fire:
+:warning-caption: :warning:
+
+== general
+
+* ApplicationContext implements interface ApplicationEventPublisher
+
+Interfaces:
+
+* ApplicationEvent
+* ApplicationEventListener
+
+If a bean that implmeents the listener is deployed in the context, the bean will be notified of application events
+
+
