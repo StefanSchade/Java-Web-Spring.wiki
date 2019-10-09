@@ -1,0 +1,27 @@
+== xml
+
+beans.xml
+
+ConfigurableApplicationContext context = new ClassPathXmlApplicationContext(CONFIG_LOCATION_STRING);
+context.getBean
+
+== java class
+
+
+== annotations
+
+Add a java class for the 
+
+Stereotype annotation @Configuration, candidate for component scanning
+
+below configuration @ComponentScan(basePackages = "abc")
+
+by default scanning occurs from the home package of this class
+
+fix main
+
+ConfigurableApplicationContext context = new AnnotationConfigApplicationContext(Config_Class);
+
+
+
+add component scann 
