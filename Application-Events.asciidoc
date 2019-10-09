@@ -7,7 +7,7 @@
 :caution-caption: :fire:
 :warning-caption: :warning:
 
-== general
+== interface
 
 * ApplicationContext implements interface ApplicationEventPublisher
 
@@ -18,4 +18,14 @@ Interfaces:
 
 If a bean that implmeents the listener is deployed in the context, the bean will be notified of application events
 
+
+=== via annotations
+
+@EventListener
+
+method then can be named however we like
+
+but it has to ave the parameter to define the type of Event
+
+it can be a parameter to the annotation
 
