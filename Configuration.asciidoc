@@ -52,3 +52,7 @@ ConfigurableApplicationContext context = new AnnotationConfigApplicationContext(
 
 
 add component scann 
+
+
+
+@Import
