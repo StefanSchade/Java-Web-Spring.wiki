@@ -20,7 +20,7 @@
 
 === Project Structure
 
-* Setup Multi- / Single-Module maven project in IDE
+* Setup https://github.com/StefanSchade/Tools-Build-Maven/wiki/Multi-Module-Project[Multi-] / https://github.com/StefanSchade/Tools-Build-Maven/wiki/Project-Setup[Single-]Module maven project in IDE
 * Add Webapps folder if needed
 
 === Maven Pluggions
