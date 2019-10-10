@@ -21,12 +21,13 @@
 === Project Structure
 
 * Setup https://github.com/StefanSchade/Tools-Build-Maven/wiki/Multi-Module-Project[Multi-] / https://github.com/StefanSchade/Tools-Build-Maven/wiki/Project-Setup[Single-]Module maven project in IDE
-* Add Webapps folder if needed
+* Add https://github.com/StefanSchade/Tools-Build-Maven/wiki/Maven-WAR-Plugin[Webapps] folder if needed
 
 === Maven Pluggions
 
 * maven-compiler pluggin
 * logback.xml
+* https://github.com/StefanSchade/Tools-Build-Maven/wiki/Maven-WAR-Plugin[Maven WAR Plugin] if needed
 
 === Dependencies
 
