@@ -1,0 +1,51 @@
+:sectnums:
+:sectlinks:
+
+:tip-caption: :bulb:
+:note-caption: :information_source:
+:important-caption: :heavy_exclamation_mark:
+:caution-caption: :fire:
+:warning-caption: :warning:
+
+== Options & Requirements
+
+*  Multi- or Single-Module project required
+
+
+== Todos
+
+=== Project Structure
+
+* Setup Multi- / Single-Module maven project in IDE
+* Add Webapps folder if needed
+
+=== Maven Pluggions
+
+* maven-compiler pluggin
+* logback.xml
+
+=== Dependencies
+
+List of Dependencies
+
+* Spring Web MVC
+* lombock
+* logback-classic
+* javax.annotation-api
+
+Else
+
+* Use properties for version numbers
+* If working in a multi-module project, add internal dependencies
+
+=== Configuration
+
+* logback.xml
+* Execute maven goals clean and install
+
+=== Version Control
+
+* Configure `.gitignore`
+* Setup local GIT Repo
+* Setup remote Repo on Github
+* Push
