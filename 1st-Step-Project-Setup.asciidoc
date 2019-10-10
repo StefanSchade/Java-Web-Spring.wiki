@@ -43,6 +43,8 @@ Else
 * Use properties for version numbers
 * If working in a multi-module project, add internal dependencies
 
+research latest version in public repository or download jars
+
 === Configuration
 
 * set java version
