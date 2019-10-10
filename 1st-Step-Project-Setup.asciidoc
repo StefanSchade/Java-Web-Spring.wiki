@@ -9,8 +9,12 @@
 
 == Options & Requirements
 
-*  Multi- or Single-Module project required
-
+* Multi- or Single-Module project required
+* Should plugin versions be configured using maven properties? (Best Practice: No)
+* How should the Dependency Injection be specified
+** xml based
+** java code
+** annotations
 
 == Todos
 
@@ -40,8 +44,11 @@ Else
 
 === Configuration
 
+* set java version
 * logback.xml
 * Execute maven goals clean and install
+
+* Use properties for java version number
 
 === Version Control
 
