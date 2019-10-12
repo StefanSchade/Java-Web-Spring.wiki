@@ -8,3 +8,25 @@
 :warning-caption: :warning:
 
 == various
+
+
+Controlers use service to get results
+Service layer provides business service 
+repostiory gets data
+
+Kochrezept für Webservice
+
+59 simple service callenge
+
+* Service Package
+** DemoServcie with the desired service methods
+** DemoServiceImpl implementation
+** anotate with service annotation @Service
+* Inject Service into controller: Constructor Injection: demoService field in WebController and @Autowired
+* use service int he message providing @GetMapping classes
+
+connect controller and presentation (JSP)
+
+get query param
+
+
