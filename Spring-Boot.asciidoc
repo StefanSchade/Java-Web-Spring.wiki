@@ -9,4 +9,6 @@
 
 == Spring Initializr
 
+https://start.spring.io/[Spring Initializr]
+
 Generate
