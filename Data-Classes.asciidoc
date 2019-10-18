@@ -47,7 +47,7 @@ So far there are multiple approaces to access this data
 
 === Spring Data Modules
 
-* **[Data Commons]** Defines the common concepts for all Spring Data modules: repository and query methods 
+* **https://github.com/StefanSchade/Java-Web-Spring/wiki/Data-Classes#131-data-commons[Data Commons]** Defines the common concepts for all Spring Data modules: repository and query methods 
 * **Data JPA** Provides easy integration with JPA repositories 
 * **Data MongoDB** Provides easy integration with MongoDB: a document-based data store 
 * **Data REST** Provides the functionality to expose Spring Data repositories as REST services with minimal code 
@@ -55,6 +55,9 @@ So far there are multiple approaces to access this data
 * **Apache Hadoop** Provides easy integration with Hadoop
 
 ==== Data Commons
+
+* provides the basic abstractions behind Spring Data modules
+* defines common interfaces and patterns 
 
 ====== a
 
