@@ -47,11 +47,14 @@ So far there are multiple approaces to access this data
 
 === Spring Data Modules
 
-* **Data Commons** Defines the common concepts for all Spring Data modules: repository and query methods 
+* **[Data Commons]** Defines the common concepts for all Spring Data modules: repository and query methods 
 * **Data JPA** Provides easy integration with JPA repositories 
 * **Data MongoDB** Provides easy integration with MongoDB: a document-based data store 
 * **Data REST** Provides the functionality to expose Spring Data repositories as REST services with minimal code 
 * **Data for Apache Cassandra** Provides easy integration with Cassandra 
 * **Apache Hadoop** Provides easy integration with Hadoop
 
+==== Data Commons
+
+====== a
 
