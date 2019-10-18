@@ -60,9 +60,9 @@ provides basic  Spring Data abstractions (interfaces and patterns)
 
 **important interfaces:**
 
-* **Repository<T, ID extends Serializable>** marker interface, should be implemented by any class interacting with database
-* **CrudRepository<T, ID extends Serializable> extends Repository<T, ID>** defines basic CRUD operations 
-* **PagingAndSortingRepository<T, ID extends Serializable> extends CrudRepository<T, ID>** defines methods to divide `ResultSet` into pages
+* `Repository<T, ID extends Serializable>` marker interface, should be implemented by any class interacting with database
+* `CrudRepository<T, ID extends Serializable> extends Repository<T, ID>` defines basic CRUD operations 
+* `PagingAndSortingRepository<T, ID extends Serializable> extends CrudRepository<T, ID>` defines methods to divide `ResultSet` into pages
 
 
 
