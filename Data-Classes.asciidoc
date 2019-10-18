@@ -48,7 +48,7 @@ So far there are multiple approaces to access this data
 === Spring Data Modules
 
 * **https://github.com/StefanSchade/Java-Web-Spring/wiki/Data-Classes#131-data-commons[Data Commons]** Defines the common concepts for all Spring Data modules: repository and query methods 
-* **Data JPA** Provides easy integration with JPA repositories 
+* **https://github.com/StefanSchade/Java-Web-Spring/wiki/Data-Classes#132-data-jpa[Data JPA]** Provides easy integration with JPA repositories 
 * **Data MongoDB** Provides easy integration with MongoDB: a document-based data store 
 * **Data REST** Provides the functionality to expose Spring Data repositories as REST services with minimal code 
 * **Data for Apache Cassandra** Provides easy integration with Cassandra 
@@ -56,7 +56,9 @@ So far there are multiple approaces to access this data
 
 ==== Data Commons
 
-provides basic  Spring Data abstractions (interfaces and patterns) **important interfaces:**
+provides basic Spring Data abstractions (interfaces and patterns) 
+
+**important interfaces:**
 
 * `Repository<T, ID extends Serializable>` marker interface, should be implemented by any class interacting with database
 * `CrudRepository<T, ID extends Serializable> extends Repository<T, ID>` defines basic CRUD operations 
@@ -65,6 +67,17 @@ provides basic  Spring Data abstractions (interfaces and patterns) **important i
 https://mvnrepository.com/artifact/org.springframework.data/spring-data-commons-core[coordinates]
 
 ==== Data JPA
+
+provides implementations for the **Data Commons** interfaces, dedicated to the access of relational dbs using JPA 
+
+**JPA specific interface**
+
+* public interface JpaRepository<T, ID extends Serializable> extends PagingAndSortingRepository<T, ID>, QueryByExampleExecutor<T>
+
+**JPA specific implementations**
+
+* public class SimpleJpaRepository<T, ID extends Serializable> implements JpaRepository<T, ID>, JpaSpecificationExecutor<T> (implementations of CrudRepository)
+
 
 
 
