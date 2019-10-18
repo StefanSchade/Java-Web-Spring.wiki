@@ -9,5 +9,49 @@
 
 **For This section also refer to:** Managing Data with Spring Data / Karanam, Ranga Rao. Mastering Spring 5: An effective guide to build enterprise applications using Java Spring and Spring Boot framework, 2nd Edition . Packt Publishing. Kindle-Version. (Position 6591)
 
-== Managing Data
+== Introduction
+
+=== Motivation
+
+We want to access data from a variety of data stores
+
+* relational database systems
+** MySQL
+** Oracle
+** etc.
+* nosql-databases
+** Hadoop
+** Cassandra
+** MongoDB
+
+This is a step into the "Big Data" field characterised by:
+
+* Unstructured data
+* large volumes
+* scalability
+
+So far there are multiple approaces to access this data
+
+* JDBC
+* JPA
+
+**Sprint Data aims to provide a common approach**
+
+=== Spring Data Features
+
+* integration with multiple data stores through various repositories 
+* ability to parse and form queries based on repository method names 
+* Providing the default CRUD functionality 
+* Basic support for auditing
+* integration with Spring (MVC / REST)
+
+=== Spring Data Modules
+
+* **Data Commons** Defines the common concepts for all Spring Data modules: repository and query methods 
+* **Data JPA** Provides easy integration with JPA repositories 
+* **Data MongoDB** Provides easy integration with MongoDB: a document-based data store 
+* **Data REST** Provides the functionality to expose Spring Data repositories as REST services with minimal code 
+* **Data for Apache Cassandra** Provides easy integration with Cassandra 
+* **Apache Hadoop** Provides easy integration with Hadoop
+
 
