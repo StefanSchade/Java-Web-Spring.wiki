@@ -56,8 +56,7 @@ So far there are multiple approaces to access this data
 
 ==== Data Commons
 
-* provides the basic abstractions behind Spring Data modules
-* defines common interfaces and patterns 
+provides basic  Spring Data abstractions (interfaces and patterns) 
 
 ====== a
 
