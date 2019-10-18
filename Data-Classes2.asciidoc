@@ -1,0 +1,7 @@
+
+
+
+
+Managing Data with Spring Data
+
+Karanam, Ranga Rao. Mastering Spring 5: An effective guide to build enterprise applications using Java Spring and Spring Boot framework, 2nd Edition . Packt Publishing. Kindle-Version. 
